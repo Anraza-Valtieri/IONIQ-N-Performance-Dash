@@ -1,0 +1,19 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.grandeur5w.performance" android:versionCode="60" android:versionName="1.0.36">
+    <uses-sdk android:minSdkVersion="19" android:targetSdkVersion="19" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="com.grandeur5w.activesound.permission.CONTROL_POWER" />
+    <permission android:name="com.grandeur5w.performance.permission.CONTROL_SCREEN" android:protectionLevel="signature" />
+    <application android:label="N 퍼포먼스 대시" android:icon="@drawable/icon" android:debuggable="false" android:allowBackup="false" android:theme="@android:style/Theme.Holo.NoActionBar">
+        <uses-library android:name="automotive" android:required="false" />
+        <activity android:name="com.grandeur5w.performance.PerformanceActivity" android:exported="true" android:launchMode="singleTask" android:screenOrientation="landscape">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity>
+        <service android:name="com.grandeur5w.performance.ModeScreenService" android:exported="true" android:permission="com.grandeur5w.performance.permission.CONTROL_SCREEN" />
+        <meta-data android:name="com.grandeur5w.performance.CONTROL_SCREEN_VERSION" android:value="1" />
+        <service android:name="com.grandeur5w.performance.AutoSportService" android:exported="false" android:stopWithTask="false" />
+        <receiver android:name="com.grandeur5w.performance.AutoSportBootReceiver" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.BOOT_COMPLETED" /><action android:name="android.intent.action.MY_PACKAGE_REPLACED" /><action android:name="com.hkmc.intent.action.SYSTEM_POWERON" /><action android:name="com.mobis.intent.action.SCREEN_ON" /></intent-filter>
+        </receiver>
+    </application>
+</manifest>

@@ -1,0 +1,34 @@
+.reading,.headerVoltage{fill:#f1f6fc}
+.reading{font-weight:600}
+.label,.small.muted,.useLabel,.useMuted,.useMini,.useUnit,.headerVoltageUnit{fill:#9ba9bb}
+.gear,.mode,.headerBatteryBolt{fill:#aacae6}
+.arc{stroke:#aacae6}
+.arcBase{stroke:#202934}
+.auxCard{fill:#000000;stroke:#20282e}
+.line{stroke:#20282e}
+.menuHit,.headerVoltageBox{fill:#000000;stroke:#20282e}
+.settingsGear{fill:#9ba9bb}
+.headerBatteryIcon{stroke:#9ba9bb}
+.inputBarBase{fill:#202934}
+.inputBar{fill:#aacae6}
+.gOuter{fill:#000000;stroke:#9ba9bb}
+.gRing,.gAxes{stroke:#20282e}
+.gOrigin{stroke:#9ba9bb}
+.gHalo,.gPoint{fill:#aacae6}
+.gPoint{stroke:#f1f6fc}
+.useGVector,.guideRail{stroke:#aacae6}
+.guideBand{fill:#aacae6}
+.guideCross{stroke:#9ba9bb}
+.modeSport,.reading.modeSport{fill:#ff6068}
+.modeEco,.reading.modeEco{fill:#68d98c}
+.modeComfort,.reading.modeComfort{fill:#6bb8ff}
+.reading.rpmWarmText{fill:#e6b34d}
+.reading.rpmRedText{fill:#ff6068}
+.arc.rpmWarm{stroke:#e6b34d}
+.arc.rpmRed{stroke:#f14b56}
+body,main{background:#000000;}
+.arc.rpmDim{stroke:#672832;}
+
+.soundTitle,.soundGLabel,.soundStatus{fill:#9ba9bb}.soundButtonBox{fill:#10151b;stroke:#2b3d4a}.soundPowerText{fill:#f1f6fc}.soundGear{fill:#9ba9bb}.soundPowerIcon{stroke:#9ba9bb}.soundOn .soundButtonBox{fill:#21313d}.soundOn .soundPowerText{fill:#aacae6}.soundOn .soundPowerIcon{stroke:#aacae6}
+
+.soundToggleTrack{fill:#202934;stroke:#415361}.soundToggleText{fill:#9ba9bb}.soundOn .soundToggleTrack{fill:#aacae6;stroke:#aacae6}.soundOn .soundToggleText{fill:#10151b}

@@ -1,0 +1,59 @@
+*{box-sizing:border-box}html,body,main{-webkit-text-size-adjust:none;text-size-adjust:none;width:100%;height:100%;margin:0;overflow:hidden;background:#091016;color:#eaf3f8;font-family:Roboto,'Noto Sans KR',sans-serif}main{position:relative}svg{display:block;width:100%;height:100%}text{font-variant-numeric:tabular-nums}.brand{fill:#eaf3f8;font-size:28px;letter-spacing:4px;font-weight:600}.small{font-size:19px;letter-spacing:.7px}.muted{fill:#8ba6b7}.warm{fill:#dcb26a}.line{stroke:#29404d;stroke-width:1;fill:none}.label{fill:#95afbf;font-size:23px;letter-spacing:1px}.reading{fill:#eaf3f8;font-weight:500}.rpm{font-size:106px}.speed{font-size:164px}.gear{fill:#a5d9ed;font-size:174px;font-weight:500}.mode{fill:#a5d9ed;font-size:23px;letter-spacing:2px}.thermalLabel{fill:#95afbf;font-size:20px;letter-spacing:0}.temperature{font-size:48px}.unit{fill:#8ba6b7;font-size:27px}.status{fill:#dce8ef;font-size:19px}.arcBase,.arc{fill:none;stroke-width:15}.arcBase{stroke:#233845}.arc{stroke:#a5d9ed;stroke-linecap:butt}
+
+.pageButtonBox{fill:#192e3b;stroke:#56798c;stroke-width:1}.pageButtonText{fill:#d8edf7;font-size:23px;font-weight:500}.pageButtonBox{pointer-events:all}.pageButtonText{pointer-events:none}#pageButton{cursor:pointer}#pageButton:focus .pageButtonBox{stroke:#a5d9ed;stroke-width:3}.auxCard{fill:#101f29;stroke:#29404d;stroke-width:1}.intakeReading{font-size:94px}.pressureReading{font-size:65px}.carOutline{fill:#182c39;stroke:#5c7b8c;stroke-width:2}.carGlass{fill:#233f50;stroke:#537383;stroke-width:1}
+
+.arc.rpmWarm{stroke:#e6b34d}.arc.rpmRed{stroke:#f14b56}.arc.rpmDim{stroke:#672832}.reading.rpmWarmText{fill:#e6b34d}.reading.rpmRedText{fill:#ff6068}.shiftHint{fill:#ff6068;font-size:21px;font-weight:700;letter-spacing:4px}
+
+.pedalReading{font-size:110px}.steeringReading{font-size:76px}.drivingUnit{fill:#8ba6b7;font-size:42px}.drivingDirection{fill:#a5d9ed;font-size:25px}.wheelBase{fill:none;stroke:#29404d;stroke-width:2}.wheelRim{fill:none;stroke:#a5d9ed;stroke-width:13}.wheelSpokes{fill:none;stroke:#a5d9ed;stroke-width:13;stroke-linecap:round}
+.chassisReading{font-size:64px}.brakeReading{font-size:78px}.brakeUnit{fill:#8ba6b7;font-size:34px}.chassisDirection{fill:#a5d9ed;font-size:23px}.referenceBadge{fill:#dcb26a;font-size:20px;font-weight:600}
+
+.gOuter{fill:#0c1821;stroke:#5b8095;stroke-width:2}.gRing{fill:none;stroke:#355363;stroke-width:1}.gAxes{fill:none;stroke:#456574;stroke-width:1;stroke-dasharray:4 5}.gOrigin{fill:none;stroke:#799bad;stroke-width:1.5}.gDirection{fill:#a5becd;font-size:20px}.gTick{fill:#668696;font-size:16px}.gScale{fill:#8ba6b7;font-size:18px}.gVector{stroke:#96d1e8;stroke-width:3;stroke-linecap:round}.gHalo{fill:#a5d9ed;opacity:.16}.gPoint{fill:#a5d9ed;stroke:#eaf3f8;stroke-width:2}.gWaiting{fill:#dcb26a;font-size:19px}.gNumberUnit{fill:#8ba6b7;font-size:30px}.gBrakeLabel{fill:#95afbf;font-size:21px}
+.ratioScale{fill:#8ba6b7;font-size:16px}.ratioState{fill:#dcb26a;font-size:18px}.referenceButton{cursor:pointer}.referenceButtonLabel{fill:#a5d9ed;font-size:18px;pointer-events:none}
+.gTiltNote{fill:#dcb26a;font-size:18px}
+
+.headerVoltageBox{fill:#132631;stroke:#304d5c;stroke-width:1}.headerBatteryIcon{fill:none;stroke:#8ba6b7;stroke-width:1.5}.headerBatteryBolt{fill:#a5d9ed;stroke:none}.headerVoltage{fill:#eaf3f8;font-size:22px;font-weight:500}.headerVoltageUnit{fill:#8ba6b7;font-size:18px}
+
+.useRpm{font-size:78px}.useArc{stroke-width:12}.useGear{font-size:120px}.useSpeed{font-size:126px}.useLabel{fill:#95afbf;font-size:20px}.useMuted{fill:#8ba6b7;font-size:18px}.useMini{fill:#8ba6b7;font-size:15px}.useTemperature{font-size:32px}.useGValue{font-size:34px}.usePedal{font-size:42px}.useUnit{fill:#8ba6b7;font-size:21px}.useSteering{font-size:36px}.useBrake{font-size:36px}.usePressure{font-size:35px}.useWheel{fill:none;stroke:#a5d9ed;stroke-width:4;stroke-linecap:round}.useReference{fill:#a5d9ed;font-size:15px;pointer-events:none}
+
+.compactGValue{font-size:30px}.guideSteering{font-size:28px}.guideBand{fill:#a5d9ed;fill-opacity:.07;stroke:none}.guideRail{fill:none;stroke:#a5d9ed;stroke-width:3;stroke-linecap:round}.guideCross{fill:none;stroke:#719bae;stroke-width:1.5;stroke-dasharray:4 4}.useGVector{stroke:#96d1e8;stroke-width:2;stroke-linecap:round}
+
+.menuHit{fill:#192e3b;stroke:#56798c;stroke-width:1}.menuMarks{fill:#abc4d4;font-size:22px;letter-spacing:5px;pointer-events:none}#menuButton{cursor:pointer}#menuButton:focus .menuHit{stroke:#a5d9ed;stroke-width:2}#pageViewport{-webkit-user-select:none;user-select:none;outline:none}.inputBarBase{fill:#263a47}.inputBar{fill:#a5d9ed}.pedalLive,.brakeLive{font-size:46px}.liveGValue{font-size:36px}.modeSport{fill:#ff6068}.modeEco{fill:#68d98c}.modeComfort{fill:#6bb8ff}
+
+.pageDots{pointer-events:none}.pageDot{fill:#3f5967}.pageDotCurrent{fill:#a5d9ed}
+
+.useSteeringMode{font-size:28px}
+
+.reading.useSteeringMode.muted{fill:#8ba6b7}
+
+#backButton{cursor:pointer}.logoBackHit{fill:transparent;stroke:none}#backButton:focus .logoBackHit{stroke:#a5d9ed;stroke-width:2}.settingsGear{fill:#abc4d4;pointer-events:none}
+
+.rearLampGlow{fill:none;stroke:#ff2b3c;stroke-width:15;stroke-linecap:round;opacity:.2}.rearLampCore{fill:none;stroke:#ff2b3c;stroke-width:5.5;stroke-linecap:round}
+
+/* Static pixels and live vector readings have separate composited surfaces. */
+#staticBackground{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;-webkit-transform:translateZ(0);transform:translateZ(0)}
+#dashboardRoot{position:absolute;left:0;top:0;background:transparent;-webkit-transform:translateZ(0);transform:translateZ(0)}
+.controlHit{fill:transparent;stroke:none;pointer-events:all}
+#menuButton:focus .controlHit{stroke:#a5d9ed;stroke-width:2}
+
+/* Compact G readings and sound link. No animated effects on the live surface. */
+.liveGValue{font-size:28px}.soundGLabel{fill:#95afbf;font-size:16px}.soundTitle{fill:#95afbf;font-size:20px;font-weight:400}
+#useLongMps,#useLatMps{font-size:15px}
+.soundButtonBox{fill:#192e3b;stroke:#56798c;stroke-width:1;pointer-events:all}
+.soundPowerIcon{fill:none;stroke:#95afbf;stroke-width:2;stroke-linecap:round;pointer-events:none}
+.soundPowerText{fill:#eaf3f8;font-size:24px;font-weight:600;pointer-events:none}.soundGear{fill:#abc4d4;pointer-events:none}
+.soundStatus{fill:#95afbf;font-size:14px}.soundOn .soundButtonBox{fill:#233d48}.soundOn .soundPowerText,.soundOn .soundPowerIcon{fill:#a5d9ed;stroke:none}.soundOn .soundPowerIcon{fill:none;stroke:#a5d9ed}
+#soundPowerButton,#soundSettingsButton{cursor:pointer}#soundPowerButton[aria-disabled="true"]{opacity:.55;cursor:default}
+#soundPowerButton:focus .soundButtonBox,#soundSettingsButton:focus .soundButtonBox{stroke:#a5d9ed;stroke-width:2}
+
+.soundIndicatorCore{fill:#78838c}.soundIndicatorHalo{fill:#78838c;opacity:.16}
+.soundIndicatorOff .soundIndicatorCore,.soundIndicatorOff .soundIndicatorHalo{fill:#f04452}
+.soundIndicatorLoading .soundIndicatorCore,.soundIndicatorLoading .soundIndicatorHalo{fill:#ffc940}
+.soundIndicatorOn .soundIndicatorCore,.soundIndicatorOn .soundIndicatorHalo{fill:#39d97a}
+
+/* Static-position toggle; redraw only when Studio power state changes. */
+.soundToggleHit{fill:transparent;stroke:none;pointer-events:all}
+.soundToggleTrack{fill:#263a47;stroke:#56798c;stroke-width:1;pointer-events:none}
+.soundToggleThumb{fill:#f4f7fa;stroke:#a7b7c1;stroke-width:1;pointer-events:none}
+.soundToggleText{fill:#abc4d4;font-size:14px;font-weight:600;pointer-events:none}
+.soundOn .soundToggleTrack{fill:#a5d9ed;stroke:#a5d9ed}.soundOn .soundToggleText{fill:#14232d}
+#soundPowerButton:focus .soundToggleHit{stroke:#a5d9ed;stroke-width:2}
